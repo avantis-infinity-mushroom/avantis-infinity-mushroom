@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart | Avantis Infinity Mushroom</title>
+<meta name="description" content="Review your Avantis Infinity Mushroom selection before checkout.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader"><div class="loader-mark"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26"/></svg></div><span>Avantis</span></div>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo.png" alt="Avantis Infinity Mushroom logo">
+      <span class="nav-logo-text">Avantis<span>Infinity Mushroom</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="cart.html" class="nav-icon-btn active"><i class="fa-solid fa-basket-shopping"></i><span class="cart-count">0</span></a>
+      <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <button class="mobile-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="index.html">Home</a>
+  <a href="products.html">Shop</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="cart.html">Cart</a>
+</div>
+
+<section class="page-hero" style="padding-bottom:60px;">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Cart</div>
+    <h1>Your Cart</h1>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+
+    <div data-cart-empty class="empty-state" style="display:none;">
+      <i class="fa-solid fa-basket-shopping"></i>
+      <h3>Your cart is feeling light</h3>
+      <p class="lead">Discover the formula your routine has been missing.</p>
+      <a href="products.html" class="btn btn-primary">Continue Shopping</a>
+    </div>
+
+    <div data-cart-full class="cart-layout" style="display:none;">
+      <div>
+        <table class="cart-table">
+          <thead>
+            <tr><th>Product</th><th>Quantity</th><th>Total</th><th></th></tr>
+          </thead>
+          <tbody data-cart-body></tbody>
+        </table>
+        <div style="margin-top:26px;">
+          <a href="products.html" class="btn btn-outline dark"><i class="fa-solid fa-arrow-left"></i>&nbsp; Continue Shopping</a>
+        </div>
+      </div>
+
+      <div class="summary-card">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Subtotal</span><span data-subtotal>&#8377;0</span></div>
+        <div class="summary-row"><span>Shipping</span><span data-shipping>Free</span></div>
+        <div class="promo-row">
+          <input type="text" placeholder="Promo code">
+          <button class="btn btn-sm btn-outline dark">Apply</button>
+        </div>
+        <div class="summary-row total"><span>Total</span><span data-total>&#8377;0</span></div>
+        <a href="checkout.html" class="btn btn-primary btn-block mt-40">Proceed to Checkout</a>
+        <div class="badge-row" style="justify-content:center; margin-top:22px;">
+          <span class="badge-pill"><i class="fa-solid fa-lock"></i> Secure Checkout</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="images/logo.png" alt="Avantis Infinity Mushroom logo"><span class="footer-logo-text">Avantis Infinity Mushroom</span></div>
+        <p>Premium dual-extracted medicinal mushrooms, formulated for mind, body and longevity. Sustainably sourced, rigorously tested.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="product.html?id=lions-mane">Lion&rsquo;s Mane</a></li>
+          <li><a href="product.html?id=reishi">Reishi</a></li>
+          <li><a href="product.html?id=cordyceps">Cordyceps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="about.html#sourcing">Sourcing</a></li>
+          <li><a href="about.html#quality">Quality Testing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Stay Connected</h4>
+        <p>Join our newsletter for wellness rituals, science notes and early access to new formulas.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Avantis Infinity Mushroom. All rights reserved.</span>
+      <span>Crafted with reverence for nature &amp; science.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/910000000000" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<script src="script.js"></script>
+</body>
+</html>

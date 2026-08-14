@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | Avantis Infinity Mushroom</title>
+<meta name="description" content="Complete your Avantis Infinity Mushroom order.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader"><div class="loader-mark"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26"/></svg></div><span>Avantis</span></div>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo.png" alt="Avantis Infinity Mushroom logo">
+      <span class="nav-logo-text">Avantis<span>Infinity Mushroom</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="cart.html" class="nav-icon-btn"><i class="fa-solid fa-basket-shopping"></i><span class="cart-count">0</span></a>
+      <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <button class="mobile-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <a href="index.html">Home</a>
+  <a href="products.html">Shop</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="cart.html">Cart</a>
+</div>
+
+<section class="page-hero" style="padding-bottom:60px;">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; <a href="cart.html" style="color:rgba(247,244,237,.6);">Cart</a> &nbsp;/&nbsp; Checkout</div>
+    <h1>Checkout</h1>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="cart-layout">
+
+      <div data-checkout-form-wrap>
+        <form data-checkout-form>
+          <div class="checkout-panel">
+            <h3><span class="step-num">1</span> Shipping Details</h3>
+            <div class="form-grid">
+              <div class="field"><label>Full Name</label><input type="text" required placeholder="Ananya Rao"></div>
+              <div class="field"><label>Phone Number</label><input type="tel" required placeholder="+91 98765 43210"></div>
+              <div class="field" style="grid-column:1/-1;"><label>Email Address</label><input type="email" required placeholder="you@email.com"></div>
+              <div class="field" style="grid-column:1/-1;"><label>Address</label><input type="text" required placeholder="Flat, street, area"></div>
+              <div class="field"><label>City</label><input type="text" required placeholder="Coimbatore"></div>
+              <div class="field"><label>State</label><input type="text" required placeholder="Tamil Nadu"></div>
+              <div class="field"><label>PIN Code</label><input type="text" required placeholder="641001"></div>
+              <div class="field"><label>Country</label>
+                <select required>
+                  <option>India</option>
+                  <option>United States</option>
+                  <option>United Kingdom</option>
+                  <option>United Arab Emirates</option>
+                  <option>Singapore</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout-panel">
+            <h3><span class="step-num">2</span> Payment Method</h3>
+            <p style="font-size:13px; color:var(--ink-soft); margin-bottom:18px;">This is a demo checkout &mdash; no real payment gateway is connected.</p>
+            <div class="payment-options">
+              <div class="payment-option active"><i class="fa-solid fa-credit-card"></i>Card</div>
+              <div class="payment-option"><i class="fa-solid fa-mobile-screen-button"></i>UPI</div>
+              <div class="payment-option"><i class="fa-solid fa-truck"></i>Cash on Delivery</div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Place Order &nbsp;<i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+
+      <div data-order-success style="display:none;" class="checkout-panel text-center">
+        <div style="font-size:52px; color:var(--gold); margin-bottom:18px;"><i class="fa-solid fa-circle-check"></i></div>
+        <h3 style="justify-content:center;">Order Placed Successfully</h3>
+        <p class="lead">Thank you &mdash; a confirmation has been sent to your email. Your ritual is on its way.</p>
+        <a href="products.html" class="btn btn-outline dark mt-40">Continue Shopping</a>
+      </div>
+
+      <div class="summary-card">
+        <h3>Order Summary</h3>
+        <div data-order-items style="margin-bottom:18px;"></div>
+        <div class="summary-row"><span>Subtotal</span><span data-co-subtotal>&#8377;0</span></div>
+        <div class="summary-row"><span>Shipping</span><span data-co-shipping>Free</span></div>
+        <div class="summary-row total"><span>Total</span><span data-co-total>&#8377;0</span></div>
+        <div class="badge-row" style="justify-content:center; margin-top:22px;">
+          <span class="badge-pill"><i class="fa-solid fa-lock"></i> Encrypted &amp; Secure</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="images/logo.png" alt="Avantis Infinity Mushroom logo"><span class="footer-logo-text">Avantis Infinity Mushroom</span></div>
+        <p>Premium dual-extracted medicinal mushrooms, formulated for mind, body and longevity. Sustainably sourced, rigorously tested.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="products.html">All Products</a></li>
+          <li><a href="product.html?id=lions-mane">Lion&rsquo;s Mane</a></li>
+          <li><a href="product.html?id=reishi">Reishi</a></li>
+          <li><a href="product.html?id=cordyceps">Cordyceps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="about.html#sourcing">Sourcing</a></li>
+          <li><a href="about.html#quality">Quality Testing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Stay Connected</h4>
+        <p>Join our newsletter for wellness rituals, science notes and early access to new formulas.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Avantis Infinity Mushroom. All rights reserved.</span>
+      <span>Crafted with reverence for nature &amp; science.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/910000000000" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<script src="script.js"></script>
+</body>
+</html>
